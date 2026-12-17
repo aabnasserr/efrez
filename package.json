@@ -1,7 +1,7 @@
 {
-  "name": "rattib",
+  "name": "efrez",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Keeps your Downloads folder organized by file type — macOS & Windows",
   "license": "MIT",
   "scripts": {

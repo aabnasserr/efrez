@@ -2,7 +2,7 @@
 @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(fonts/Inter-latin.woff2) format('woff2'); }
 @font-face { font-family: 'Space Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/SpaceMono-Regular-latin.woff2) format('woff2'); }
 
-/* ===== Design system (from the Rattib design) ===== */
+/* ===== Design system (from the Efrez design) ===== */
 :root {
   --bg-page: #ffffff;
   --bg-band-1: #f7f5f7;

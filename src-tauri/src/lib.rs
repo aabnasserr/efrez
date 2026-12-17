@@ -15,7 +15,7 @@ use tauri_plugin_dialog::{DialogExt, MessageDialogButtons};
 use tauri_plugin_notification::NotificationExt;
 use tauri_plugin_opener::OpenerExt;
 
-const CHANGED: &str = "rattib://changed";
+const CHANGED: &str = "efrez://changed";
 const HISTORY_LIMIT: usize = 50;
 
 struct AppState {
@@ -56,9 +56,9 @@ fn save_json<T: Serialize>(path: &Path, value: &T) {
 fn tr(lang: &str, key: &str) -> &'static str {
     let ar = lang != "en";
     match key {
-        "organize" => if ar { "رتّب دلوقتي" } else { "Organize now" },
+        "organize" => if ar { "افرز دلوقتي" } else { "Organize now" },
         "auto" => if ar { "تنظيم تلقائي" } else { "Auto-organize" },
-        "open" => if ar { "افتح رتّب" } else { "Open Rattib" },
+        "open" => if ar { "افتح افرز" } else { "Open Efrez" },
         "open_root" => if ar { "افتح المجلد" } else { "Open folder" },
         "quit" => if ar { "إنهاء" } else { "Quit" },
         _ => "",
@@ -128,7 +128,7 @@ fn run_organize(app: &AppHandle, exclude: HashSet<String>, automatic: bool) -> (
         } else {
             format!("تم نقل {} عنصر إلى مجلداتها", outcome.moved)
         };
-        let _ = app.notification().builder().title("Rattib — رتّب").body(body).show();
+        let _ = app.notification().builder().title("Efrez — افرز").body(body).show();
     }
     (outcome, skipped)
 }
@@ -348,14 +348,14 @@ pub fn run() {
             });
 
             // macOS tints a black template icon for the menu bar; Windows shows the full-colour app icon in the tray.
-            let tray = TrayIconBuilder::with_id("rattib");
+            let tray = TrayIconBuilder::with_id("efrez");
             let tray = if cfg!(target_os = "macos") {
                 tray.icon_templated(tauri::include_image!("icons/tray.png"))
             } else {
                 tray.icon(app.default_window_icon().cloned().expect("bundle icon").to_owned())
             };
             let tray = tray
-                .tooltip("Rattib — رتّب")
+                .tooltip("Efrez — افرز")
                 .menu(&tray_menu)
                 .show_menu_on_left_click(cfg!(target_os = "macos"))
                 .on_menu_event(|app, event| match event.id.as_ref() {
@@ -393,7 +393,7 @@ pub fn run() {
             Ok(())
         })
         .on_window_event(|window, event| {
-            // Closing the window keeps Rattib in the tray / menu bar so auto-organize keeps running.
+            // Closing the window keeps Efrez in the tray / menu bar so auto-organize keeps running.
             if let WindowEvent::CloseRequested { api, .. } = event {
                 api.prevent_close();
                 let _ = window.hide();
@@ -414,7 +414,7 @@ pub fn run() {
             categories_list,
         ])
         .build(tauri::generate_context!())
-        .expect("error while building Rattib")
+        .expect("error while building Efrez")
         .run(|_app, _event| {
             #[cfg(target_os = "macos")]
             if let RunEvent::Reopen { .. } = _event {

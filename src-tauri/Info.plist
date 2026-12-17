@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
     <key>NSDownloadsFolderUsageDescription</key>
-    <string>Rattib needs access to your Downloads folder to organize the files in it.</string>
+    <string>Efrez needs access to your Downloads folder to organize the files in it.</string>
     <key>NSDesktopFolderUsageDescription</key>
     <string>Only if you choose to organize a folder on your Desktop.</string>
     <key>NSDocumentsFolderUsageDescription</key>

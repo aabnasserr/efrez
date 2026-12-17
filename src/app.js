@@ -484,7 +484,7 @@
     await refresh();
 
     let timer;
-    backend.listen('rattib://changed', () => {
+    backend.listen('efrez://changed', () => {
       clearTimeout(timer);
       timer = setTimeout(refresh, 250);
     });

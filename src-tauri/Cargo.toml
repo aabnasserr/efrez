@@ -1,13 +1,13 @@
 [package]
-name = "rattib"
-version = "1.0.0"
-description = "Rattib — keeps your Downloads folder organized by file type"
+name = "efrez"
+version = "1.1.0"
+description = "Efrez — keeps your Downloads folder organized by file type"
 authors = ["aabnasserr"]
 license = "MIT"
 edition = "2021"
 
 [lib]
-name = "rattib_lib"
+name = "efrez_lib"
 crate-type = ["staticlib", "cdylib", "rlib"]
 
 [build-dependencies]

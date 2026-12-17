@@ -387,7 +387,7 @@ mod tests {
     }
 
     fn fixture() -> (tempfile::TempDir, Settings) {
-        let tmp = tempfile::Builder::new().prefix("rattib").tempdir().unwrap();
+        let tmp = tempfile::Builder::new().prefix("efrez").tempdir().unwrap();
         let root = tmp.path();
         for f in [
             "a.pdf", "b.PDF", "poster.psd", "big.psb", "logo.ai", "icon.svg", "photo.png", "shot.JPG", "pic.jpeg",

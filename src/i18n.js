@@ -16,7 +16,7 @@ window.I18N = {
     waiting: 'عنصر بانتظار الترتيب',
     organizedAlready: (n) => `${n} منظّم بالفعل`,
     organizedChip: (n) => `${n} منظّم`,
-    organize: 'رتّب دلوقتي',
+    organize: 'افرز دلوقتي',
     organizing: 'جارٍ الترتيب…',
     undo: 'تراجع عن آخر ترتيب',
     preview: 'معاينة ما سيتحرك',
@@ -42,7 +42,7 @@ window.I18N = {
     daysAgo: (n) => (n === 1 ? 'أمس' : `منذ ${n} أيام`),
     confirmOrganize: (n, folder) =>
       `سيتم نقل ${n} عنصر إلى مجلداتها داخل ${folder}.\n\nلن يتم حذف أي شيء، ويمكنك التراجع بزر «تراجع عن آخر ترتيب».`,
-    confirmOk: 'رتّب',
+    confirmOk: 'افرز',
     cancel: 'إلغاء',
     movedToast: (n) => `تم نقل ${n} عنصر إلى مجلداتها`,
     nothingToast: 'كل شيء منظّم بالفعل ✨',

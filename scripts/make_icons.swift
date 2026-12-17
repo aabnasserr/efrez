@@ -1,6 +1,6 @@
 import AppKit
 
-// Renders the app icon (1024px) and the macOS menu-bar template icon from the Rattib brand mark.
+// Renders the app icon (1024px) and the macOS menu-bar template icon from the Efrez brand mark.
 // usage: swift scripts/make_icons.swift <out-dir>
 let outDir = URL(fileURLWithPath: CommandLine.arguments[1])
 

@@ -44,7 +44,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           tagName: ${{ github.ref_name }}
-          releaseName: Rattib ${{ github.ref_name }}
+          releaseName: Efrez ${{ github.ref_name }}
           releaseBody: |
             **macOS** (Apple Silicon + Intel): download the `.dmg`.
             **Windows**: download the `-setup.exe` (or the `.msi`).
